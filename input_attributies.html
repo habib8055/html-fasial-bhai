@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Html Input Attributes</h1>
+    <h3> Value + readonly(specify that input feild is only for read)</h3>
+    <form>
+        <label for="vechicle">enter your favoriate car = </label>
+        <input type="text" name="car" value="toyota" readonly>
+    </form>
+    <br> <hr>
+    <h3> disabled (unclickable) + size(total area for the input ) + maxlenght</h3>
+    <form>
+        <label for="vechicle">enter your favoriate car = </label>
+        <input type="text" name="car" value="toyota" size="30" disabled>
+        <br>
+        <label for="password">enter your password</label>
+        <input type="text" name="paw" value="0000" maxlength="4" size="4">
+    </form>
+    <br><hr>
+     <h3> min and max</h3>
+    <form>
+        <label for="count">enter the number btw 5-15 = </label>
+        <input type="text" name="number" value="number" size="2" min="5" max="15">
+    </form>
+    <br><hr>
+    <h3> multiple</h3>
+    <form>
+        <label for="files">select your favoriate file = </label>
+        <input type="file" name="files" value="files" multiple>
+        <br><hr>
+        <h3>pattern + placeolder + required<h3>
+    <form action=/input_page.php>
+    <label for="insertion">enter your password</label>
+    <input type=" text" id="insertion" name="insertion" pattern="[A-Za-z]{3}" placeholder="00-000-00" required>
+    </form>
+    <br><hr>
+    <h3>step<h3>
+    <form action="/action_page.php">
+    <label for="points">Points:</label>
+    <input type="number" id="points" name="points" step="3">
+    <input type="submit" value="submit">
+    </form>
+    <br><hr>
+    <h3>autofocus<h3>
+    <form action="/action_page.php">
+    <label for="points">Points:</label>
+    <input type="number" id="points" name="points" step="3" autofocus>
+    <input type="submit" value="submit">
+    </form>
+<br><hr>
+<h3>height and width<h3>
+    <form action="/action_page.php">
+    <label for="points">Points:</label>
+    <input type="number" id="points" name="points" step="3">
+    <input type="submit" value="submit"><br>
+    <input type="image" src="box3.jpg" alt="clothes" height="200" width="200">
+    </form>
+    <br><hr>
+    <form action="/action_page.php" autocomplete="off">
+  <label for="fname">First name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Last name:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" autocomplete="off"><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+<br><hr>
+
+<form action="/action_page.html">
+    <input list="browser">
+    <datalist id="browser">
+        <option value="edge"></option>
+        <option value="cover"></option>
+        <option value="lover"></option>
+        <option value="shuraver"></option>
+    </datalist>
+    <input type="submit">
+</form>
+
+</body>
+</html>

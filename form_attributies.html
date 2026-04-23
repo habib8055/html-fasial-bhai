@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>form attribute</h1>
+    <h3>form</h3>
+    <form action="/action_page.php">
+        <label for="card">enter the card</label>
+        <input type="text" id="cards" name="cards"> 
+        <input type="submit" formaction="/action_page.php" value="submit as admin">
+    </form>
+    <br><hr>
+    <h3>formenctype</h3>
+    <form action="/action_page.php" method="get">
+        <label for="fname">your first name:</label>
+        <input type="text" id="fname" name="fname">
+        <input type="submit" formenctype="multipart/form-data" value="submit as multipart/form-data">
+    </form>
+    <br><hr>
+      <h3>formmethod +formtarget</h3>
+    <form action="/action_page.php" method="get">
+        <label for="fname">your first name:</label>
+        <input type="text" id="fname" name="fname">
+        <input type="submit" value="submit as get">
+        <input type="submit" formmethod="post" value="submit as post">
+        <input type="submit" formtarget="_blank" value="open to new page">
+    </form>
+    <h3>formnovalidate + novalidate</h3>
+    <form action="/action_page.php" novalidate>
+        <label for="fname">your first name:</label>
+        <input type="text" id="fname" name="fname">
+        <input type="submit" formnovalidate="formnovalidate" value="submit without validation">
+    </form>
+</body>
+</html>

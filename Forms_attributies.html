@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 2 method type get and post. get has limitation of 2048 charactor and not usable for important data on other hand post has no limit and can be used for it-->
+    <form action="http://127.0.0.1:5500/HTML-FORMS/First.html?submit=Submit" method="get">
+        <label for="faname">First Name:</label>
+        <input type="text" id="faname" name="faname">
+        <input type="submit" name="submit">
+    </form>
+    <br><hr>
+    <!--autocomplete on-->
+    <form action="http://127.0.0.1:5500/HTML-FORMS/First.html?submit=Submit" autocomplete="on" target="_blank">
+        <label for="faname">First Name:</label>
+        <input type="text" id="faname" name="faname">
+        <input type="submit" name="submit">
+    </form>
+</body>
+</html>

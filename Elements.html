@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/action_page.php">
+        <label for="cars">Select the car:</label>
+        <select id="cars" name="cars">
+            <option value="volvo">Volvo</option>
+            <option value="nissan">Nissan</option>
+            <option value="toyota">Toyota</option>
+           
+        </select>
+         <input type="submit">
+    </form>
+    <hr>
+    <h2>The select Element</h2>
+
+<p>The select element defines a drop-down list:</p>
+
+<form action="/action_page.php">
+  <label for="cars">Choose a car:</label>
+  <select id="cars" name="cars"> <!--select is used for dropdown list-->
+    <option value="volvo">Volvo</option>
+    <option value="saab">Saab</option>
+    <option value="fiat">Fiat</option>
+    <option value="audi" selected>Audi</option> <!--selected term used for already selected option in the list-->
+  </select>
+  <input type="submit">
+</form>
+<!--size(for the list appearence + multiple (for more selection option also input type="checkbox"))-->
+<hr>
+<form action="/action_page.php">
+    <label for="bikes">Select your favoriate bike</label>
+    <select id="bikes" name="bikes" size="1" multiple>
+        <option value="cd70">CD70</option>
+        <option value="cd125">CD125</option>
+        <option value="yamaha">Yamaha</option>
+        <option value="nisan" selected>Nissan</option>
+    </select>
+    <input type="submit">
+    </form>
+    <!-- textarea + button onclick alert-->
+     <hr><br>
+     <form action="/input_page.php">
+        <textarea name="message" style="height: 200px; width: 400px;">this is a cat in a rat row for the run in the rain where is the drain</textarea>
+        <input type="submit">
+        <button type="button" onclick="alert('Hello World')">Click me</button>
+     </form>
+     <!--feildset for frame + lagend for the feildset name-->
+     <form action="/action_page.php">
+        <fieldset>
+            <legend>personal information:-</legend>
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="fname"><br>
+                <label for="iname">Last Name:</label>
+                <input type="text" id="iname" name="iname"><br>
+                <input type="submit">
+                <br>
+                 </fieldset>
+     </form>
+                <!-- datalist-->
+<hr>
+                <form action="/action_page.php">
+                    <input list="browser">
+                    <datalist id="browser">
+                        <option value="edge">
+                        <option value="chrome">
+                        <option value="google">
+                        <option value="extreem">
+                    </datalist>
+                    <input type="submit">
+                </form>
+
+                <br><hr>
+                <form action="/action_page.php"
+                oninput="x.value=(parseInt(a.value)+parseInt(b.value))">
+                0
+                <input type="range" id="a" name="a" value="50">
+                100 +
+                <input type="number" id="b" name="b" value="50">
+                =
+                <output name="x" for="a b"></output><br><br>
+                <input type="submit">
+            </form>
+
+</body>
+</html>
